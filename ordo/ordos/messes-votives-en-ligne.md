@@ -1,7 +1,7 @@
 ---
 ordo: Messes votives (essai en ligne)
 calendrier: perpetuel
-version: 3
+version: 4
 clé: messes-votives-en-ligne
 ---
 
@@ -137,7 +137,7 @@ MESSE votive (Adeamus) du Cœur Immaculé de Marie
 3e classe --- blanc
 Là où des exercices de piété en l’honneur du Cœur Immaculé de Marie ont lieu ce jour.
 Gloria, sans Credo.
-Préface de la Très-Sainte Vierge.
+Préface de la Très-Sainte Vierge (Et te in veneratione).
 
 OU MESSE votive (Juravit) de Notre-Seigneur Jésus-Christ Souverain & Éternel Prêtre
 3e classe --- blanc
