@@ -1,7 +1,7 @@
 ---
 ordo: Messes votives (essai en ligne)
 calendrier: perpetuel
-version: 1
+version: 2
 clé: messes-votives-en-ligne
 ---
 
@@ -9,6 +9,7 @@ Lundi
 
 MESSE votive de la Très-Sainte Trinité
 4e classe --- blanc
+Préface de la Très-Sainte Trinité.
 
 ===
 
@@ -17,6 +18,7 @@ Mardi
 MESSE votive des Saints Anges
 4e classe --- blanc
 Gloria.
+Préface commune.
 
 ===
 
@@ -50,6 +52,7 @@ Vendredi
 
 MESSE votive de la Sainte Croix
 4e classe --- rouge
+Préface de la Sainte Croix.
 
 OU MESSE votive de la Passion de Notre-Seigneur
 4e classe --- rouge
