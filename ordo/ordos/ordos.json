@@ -4,11 +4,11 @@
     {
       "clé": "messes-votives-en-ligne",
       "ordo": "Messes votives (essai en ligne)",
-      "version": "1",
+      "version": "2",
       "calendrier": "perpétuel",
       "url": "messes-votives-en-ligne.md",
-      "taille": 1521,
-      "sha256": "6b9d1eb0e5254c7450df40dd5b1eb27bebdff667771fb0a002b9402e928b7fc3"
+      "taille": 1606,
+      "sha256": "a9efd81257a80221af7acd478108f6603e9d2f39d3a73c8621c7635cbb46af8a"
     }
   ]
 }
